@@ -90,7 +90,7 @@ jobs:
 
       # Cross-compile Linux aarch64 from an x86_64 ubuntu runner
       - name: Install cross-compilation tools
-        uses: taiki-e/setup-cross-toolchain-action@12b7ad4acfa95a1476779d6c06699b96ec1691f8 # v1.42.0
+        uses: taiki-e/setup-cross-toolchain-action@2c4f1f98ffaee85d11b5409fb11d468fa847abf2 # v1.45.0
         with:
           target: ${{ matrix.target }}
         if: startsWith(matrix.os, 'ubuntu')
